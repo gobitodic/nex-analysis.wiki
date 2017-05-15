@@ -7,8 +7,8 @@
   - uri (Wikidata)
   - findedatum 
   - confidence
-  -> dpa-text
-  -> tool
+  - -> dpa-text
+  - -> tool
 
 # dpa-text
 
